@@ -18,6 +18,22 @@ I am pursuing a B.E. in Cybersecurity at Bheemanna Khandre Institute of Technolo
 
 The linked repositories are public; other projects are part of my development portfolio.
 
+
+## Python cybersecurity lab projects
+
+Eight AI-assisted starter projects for hands-on learning and authorized security practice. Each has documented usage and unit tests; these are not production security products.
+
+| Project | Focus |
+| --- | --- |
+| [HashGuard](https://github.com/sunilsosp/HashGuard) | File integrity monitoring with SHA-256 baseline comparison. |
+| [AuthLogAnalyzer](https://github.com/sunilsosp/AuthLogAnalyzer) | Offline SSH authentication log triage and failed-login summaries. |
+| [SecureHeadersAudit](https://github.com/sunilsosp/SecureHeadersAudit) | Offline HTTP response header configuration review. |
+| [PassphrasePolicy](https://github.com/sunilsosp/PassphrasePolicy) | Local passphrase policy feedback without storing or transmitting secrets. |
+| [SSHConfigAudit](https://github.com/sunilsosp/SSHConfigAudit) | Offline review of selected OpenSSH server hardening settings. |
+| [IOCMatcher](https://github.com/sunilsosp/IOCMatcher) | Offline exact-match indicator correlation against structured JSONL events. |
+| [DependencyWatch](https://github.com/sunilsosp/DependencyWatch) | Offline exact-version dependency inventory comparison with a local advisory list. |
+| [FlowLens](https://github.com/sunilsosp/FlowLens) | Offline network flow CSV aggregation for traffic triage. |
+
 ## 🛠️ Technical skills
 
 | Area | Tools and topics |
