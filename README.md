@@ -4,7 +4,7 @@
 
 I am pursuing a B.E. in Cybersecurity at Bheemanna Khandre Institute of Technology (BKIT), Bhalki, after completing a Diploma in Computer Science. I enjoy building practical security tools and learning through authorized cybersecurity labs, CTFs and hands-on projects.
 
-[LinkedIn](https://www.linkedin.com/in/sunil-rathod-15987b342/) · [Public repositories](https://github.com/sunilsosp?tab=repositories)
+[Portfolio website](https://sunilsosp.github.io/) · [LinkedIn](https://www.linkedin.com/in/sunil-rathod-15987b342/) · [Public repositories](https://github.com/sunilsosp?tab=repositories)
 
 ## 🔐 Featured projects
 
