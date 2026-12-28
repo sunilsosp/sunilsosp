@@ -12,7 +12,7 @@ I am pursuing a B.E. in Cybersecurity at Bheemanna Khandre Institute of Technolo
 | --- | --- |
 | [ThreatScan](https://github.com/sunilsosp/ThreatScan) | Offline file, URL and message threat analysis using local signatures, hashes and detection rules. Python, Node.js, React, MongoDB. |
 | [Cybersecurity Study Roadmap](https://github.com/sunilsosp/Cyber-) | Personal learning roadmap covering Linux, networking, security fundamentals and hands-on labs. |
-| WiFi Sentinel | Wireless network monitoring and rogue access point detection project. |
+| [WiFi Sentinel](https://github.com/sunilsosp/WiFi-Sentinel) | Wireless security project; AI-assisted ESP32 carrier prototype with KiCad schematic, PCB layout, Gerber files and LED bench test. Physical testing and dashboard integration pending. |
 | ThreatLens | Suspicious URL and file analysis using threat intelligence and hash-based detection. |
 | LAN Chain Detection | Python-based network discovery and visualization project. |
 
